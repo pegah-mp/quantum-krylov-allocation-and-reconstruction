@@ -43,7 +43,7 @@ python -m unittest discover -s tests -v
 
 | Paper | Experiment | Model | $m$ | Budgets | Trials per budget and case |
 | --- | --- | --- | ---: | ---: | ---: |
-| Figs. 3–4 | [Shot allocation](krylov/allocation.py) | Four-spin XYZ, product state | 3 | 9 | 1,000 or 2,000 |
+| Figs. 3,4 | [Shot allocation](krylov/allocation.py) | Four-spin XYZ, product state | 3 | 9 | 1,000 or 2,000 |
 | Fig. 5 | [Spectral reconstruction](krylov/reconstruction.py) | Four-spin XYZ, two occupied energies | 2 | 10 | 5,000 |
 | Fig. 6 | [Comparison](krylov/comparison.py) | XYZ and Hubbard, seven cases | 3 or 4 | 3 | 1,000 |
 
