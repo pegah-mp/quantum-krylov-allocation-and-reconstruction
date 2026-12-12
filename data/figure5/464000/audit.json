@@ -1,0 +1,24 @@
+{
+  "integrated_k": [
+    0.564821129436656,
+    0.006557684798343856
+  ],
+  "formula_k": [
+    0.5648211294366561,
+    0.006557684798343869
+  ],
+  "max_k_discrepancy": 1.1102230246251565e-16,
+  "normal_direction_errors_vs_80_digit": [
+    1.7315564493894066e-15,
+    1.7682066258552021e-15
+  ],
+  "continuous_projection_audit": [
+    {
+      "n": 463983,
+      "max_continuous_gap_bound": 0.002466620070867024,
+      "mean_gap_bound": 2.695947523710409e-06,
+      "scaled_MSE_numerical_error_bound": 0.018033306837671195,
+      "positive_overlap_margin": true
+    }
+  ]
+}

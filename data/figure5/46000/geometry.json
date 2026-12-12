@@ -1,0 +1,44 @@
+{
+  "m": 2,
+  "L": -0.7,
+  "U": 0.4,
+  "tau": 2.5,
+  "time_condition": 2.75,
+  "occupied_energies": [
+    -0.6495966543572038,
+    0.3051100255757751
+  ],
+  "probabilities": [
+    0.6,
+    0.4
+  ],
+  "target": -0.6495966543572045,
+  "minS": 0.5872380661366539,
+  "ritz_values": [
+    -0.6495966543572045,
+    0.3051100255757751
+  ],
+  "covariance_eigenvalues": [
+    1.7486719164570363,
+    1.9738123198162456,
+    2.5322804883014305,
+    2.9387211786812375,
+    3.8037602408077054
+  ],
+  "prediction": {
+    "theta": 0.2242431584226261,
+    "k_plus": 0.5648211294366561,
+    "k_minus": 0.006557684798343869,
+    "raw": 5.3820335780416135,
+    "gain": 2.47221223007025,
+    "fraction": 0.45934537461020924,
+    "gamma2": 3.2520510771699813
+  },
+  "settings": 39,
+  "seed": 2026111701,
+  "repetitions": 5000,
+  "requested_budgets": [
+    46000
+  ],
+  "protocol": " uniform fixed allocation, true frozen GLS weights with 1e-8 ridge, true covariance reconstruction metric; no pilot and no circuit bias"
+}
